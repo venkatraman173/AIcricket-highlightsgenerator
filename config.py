@@ -1,0 +1,11 @@
+YOLO_MODEL = "models/best.pt"
+
+CONFIDENCE_THRESHOLD = 0.4
+
+PRE_EVENT_SECONDS = 5
+
+POST_EVENT_SECONDS = 5
+
+OUTPUT_FOLDER = "outputs"
+
+UPLOAD_FOLDER = "uploads"

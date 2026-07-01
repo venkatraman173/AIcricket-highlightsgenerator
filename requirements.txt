@@ -1,0 +1,11 @@
+flask
+opencv-python
+ultralytics
+numpy
+moviepy
+easyocr
+pandas
+ffmpeg-python
+torch
+torchvision
+torchaudio
